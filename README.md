@@ -47,4 +47,8 @@ export ANDROID_SDK_ROOT="$ANDROID_HOME"
 
 包名为 `com.ShiliuStudio.EyeBloom`，应用入口为 `UnityPlayerActivity`。参见 [Vibe Lab 构建验证记录](PICO_VIBELAB_CHECK.md)和 [PICO 官方提交要求](https://developer-cn.picoxr.com/document/distribute/pico-vibelab-requirements/)。
 
-本仓库未附通用开源许可证。Unity、PICO SDK 及其他第三方组件仍适用各自的许可条款。
+## 授权提示
+
+本仓库公开供查看，未附通用开源许可证。公开可访问不代表获得修改、再分发或商用授权。
+
+导出工程包含 Unity 运行时、PICO SDK 二进制文件及其他第三方组件。各组件的权利归原权利人，仍适用各自的许可条款。使用、复制或再分发前，请查阅 [PICO SDK 许可条款](https://developer-cn.picoxr.com/document/distribute/sdk-license-terms/)及相关组件的许可，并按要求取得授权。
