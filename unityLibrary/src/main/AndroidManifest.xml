@@ -50,7 +50,7 @@
     <meta-data android:name="mr_map_mgr_auto_start" android:value="0" />
     <meta-data android:name="enable_spatial_anchor" android:value="0" />
     <meta-data android:name="enable_cloud_anchor" android:value="0" />
-    <meta-data android:name="enable_mesh_anchor" android:value="0" />
+    <meta-data android:name="enable_mesh_anchor" android:value="1" />
     <meta-data android:name="enable_scene_anchor" android:value="0" />
     <meta-data android:name="enable_plane_detection" android:value="1" />
     <meta-data android:name="enable_environment_depth" android:value="0" />
